@@ -1,0 +1,8 @@
+- Restaurant (restaurant): restaurant_name[string/text], beschreibung[string/textarea], strasse[string/text], hausnummer[string/text], postleitzahl[string/text], stadt[string/text], telefon[string/tel], webseite[string/url], email[string/email]
+- Speisekarte (speisekarte): restaurant[applookup/select], gericht_name[string/text], gericht_beschreibung[string/textarea], kategorie[lookup/select], preis[number], allergene[string/text]
+  → restaurant links to app_id 69d24b2ba9f98b24cbdc38fc
+- Gruppenbestellung (gruppenbestellung): bestellung_titel[string/text], restaurant_auswahl[applookup/select], bestelldatum[date/datetimeminute], bestellfrist[date/datetimeminute], organisator_vorname[string/text], organisator_nachname[string/text], organisator_email[string/email], status[lookup/radio], hinweise[string/textarea]
+  → restaurant_auswahl links to app_id 69d24b2ba9f98b24cbdc38fc
+- Meine Bestellung (meine_bestellung): teilnehmer_vorname[string/text], teilnehmer_nachname[string/text], teilnehmer_email[string/email], gruppenbestellung_auswahl[applookup/select], menue_auswahl[applookup/select], menge[number], sonderwunsch[string/textarea], zahlungsbetrag[number], zahlungsart[lookup/radio]
+  → gruppenbestellung_auswahl links to app_id 69d24b303b91c0fd7ed73782
+  → menue_auswahl links to app_id 69d24b2f40cc1ca759a258ca
